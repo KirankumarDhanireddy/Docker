@@ -4,21 +4,21 @@ Detailed, structured notes for learning Docker from the basics to production-rea
 
 ## Table of Contents
 
-1. [What Docker is and why it exists](#1-what-docker-is-and-why-it-exists)
-2. [Docker architecture](#2-docker-architecture)
-3. [Installing Docker](#3-installing-docker)
-4. [Images](#4-images)
-5. [Containers](#5-containers)
-6. [Dockerfile: building your own images](#6-dockerfile-building-your-own-images)
-7. [Data and storage](#7-data-and-storage)
-8. [Networking](#8-networking)
-9. [Docker Compose](#9-docker-compose)
-10. [Registries: sharing images](#10-registries-sharing-images)
-11. [Best practices and security](#11-best-practices-and-security)
-12. [Debugging and troubleshooting](#12-debugging-and-troubleshooting)
-13. [Learning path](#14-learning-path)
-14. [Command cheat sheet](#13-command-cheat-sheet)
-15. [Practice projects & resources](#15-practice-projects--resources)
+1. [What Docker is and why it exists](./01-Fundamentals&Setup/01-intro.md)
+2. [Docker architecture](./01-Fundamentals&Setup/02-architecture.md)
+3. [Installing Docker](./01-Fundamentals&Setup/03-installing.md)
+4. [Images](./02-Images&Conatainers/04-images.md)
+5. [Containers](./02-Images&Conatainers/05-containers.md)
+6. [Dockerfile: building your own images](./02-Images&Conatainers/06-dockerfile.md)
+7. [Data and storage](./03-Storage,Networking&Orchestration/07-storage.md)
+8. [Networking](./03-Storage,Networking&Orchestration/08-networking.md)
+9. [Docker Compose](./03-Storage,Networking&Orchestration/09-compose.md)
+10. [Registries: sharing images](./04-ImageDistribution,Security&BestPractices/10-registries.md)
+11. [Best practices and security](./04-ImageDistribution,Security&BestPractices/11-security.md)
+12. [Debugging and troubleshooting](./05-Troubleshooting&PracticalLearning/12-debugging.md)
+13. [Learning path](#learning-path)
+14. [Command cheat sheet](#command-cheat-sheet)
+15. [Practice projects & resources](#practice-projects--resources)
 
 ## Learning path
     
